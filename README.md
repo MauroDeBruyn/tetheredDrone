@@ -1,16 +1,16 @@
 <h1 align="center">
-  <a href="#"> 🧩 Project Title </a>
+  <a href="#"> Tethered GeoDrone X4L as an Aerial LoRa/5G Base Station for Forestry Vehicle </a>
 </h1>
 
 <p align="center">
   <a href="https://github.com/MauroDeBruyn/">
-    <img alt="MauroDeBruyn - tempateProject" src="https://img.shields.io/static/v1?label=MauroDeBruyn&message=temlateProject&color=purple&logo=github"></a>
+    <img alt="MauroDeBruyn - tetheredDroneAsAerialLoRa-5GBaseStation" src="https://img.shields.io/static/v1?label=MauroDeBruyn&message=tetheredDroneAsAerialLoRa-5GBaseStation&color=purple&logo=github"></a>
   </a>
 
-  <img alt="Stars" src="https://img.shields.io/github/stars/MauroDeBruyn/REPO-NAME?style=social">
+  <img alt="Stars" src="https://img.shields.io/github/stars/MauroDeBruyn/tetheredDroneAsAerialLoRa-5GBaseStation?style=social">
   
   <a href="https://github.com/MauroDeBruyn/REPO-NAME">
-    <img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/MauroDeBruyn/REPO-NAME">
+    <img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/MauroDeBruyn/tetheredDroneAsAerialLoRa-5GBaseStation">
   </a>
 </p>
 
@@ -115,7 +115,4 @@ python app.py
 ## 👥 Contributors <a name="contributors"></a>
 
 - **Mauro De Bruyn** – Author / Student – [GitHub](https://github.com/MauroDeBruyn)  
-- **Contributor Name** – Student / Developer – [GitHub](https://github.com/githubusername)  
-- **Contributor Name** – Student / Tester – [GitHub](https://github.com/githubusername)  
 
-> 💡 Add more contributors as needed. Replace "Contributor Name" and GitHub links with actual collaborators.
