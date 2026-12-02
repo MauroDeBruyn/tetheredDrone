@@ -3,8 +3,8 @@
 </h1>
 
 <p align="center">
-  <a href="https://github.com/MauroDeBruyn/tetheredDrone">
-    <img alt="MauroDeBruyn - tetheredDroneAsAerialLoRa-5GBaseStation" src="https://img.shields.io/static/v1?label=MauroDeBruyn&message=tetheredDrone&color=purple&logo=github"></a>
+  <a href="https://github.com/MauroDeBruyn/">
+    <img alt="MauroDeBruyn - tetheredDrone" src="https://img.shields.io/static/v1?label=MauroDeBruyn&message=tetheredDrone&color=purple&logo=github"></a>
   </a>
 
   <img alt="Stars" src="https://img.shields.io/github/stars/MauroDeBruyn/tetheredDrone?style=social">
