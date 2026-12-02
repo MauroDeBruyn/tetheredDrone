@@ -106,7 +106,7 @@ python app.py
 ---
 
 ## 📚 Documentation <a name="documentation"></a>
-- See [Application Note](./resources/Docs/application_note.md) for technical details.
+- See [Application Note](./resources/docs/application_note.md) for technical details.
 - System architecture, hardware specs, and YAML setup guides are available in the `/hardware` directory.
 
 ---
