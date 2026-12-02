@@ -14,7 +14,7 @@
   </a>
 </p>
 
-![Project Banner](./resources/media/banner.png)
+![Project Banner](./resources/media/banner.jpg)
 
 <h4 align="center"> 
    Status: 🚧 Work In Progress / ✅ Completed / 🧪 Prototype
