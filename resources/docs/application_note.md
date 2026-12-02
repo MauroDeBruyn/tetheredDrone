@@ -119,27 +119,7 @@ The end product provides value for forestry researchers and field teams by offer
 
 ### 2.5 System Flow
 
-<!-- Add the system flow diagram here, for example: ![System flow](images/system-flow.png) -->
-
-```mermaid
-flowchart LR
-    subgraph GND[Ground base station]
-        PS[External power supply] --> PP[Power supply and protection]
-        DC[Data collection and processing] <--> ODI[Optical data interface]
-    end
-    subgraph TETHER[Hybrid tether: power + optical fibre]
-    end
-    subgraph UAS[Airborne platform - GeoDrone X4L]
-        OD[Optical data interface] <--> RT[Onboard data interface / router]
-        RT --> LORA[LoRa radio subsystem]
-        RT --> G5[5G radio subsystem]
-        PC[Power conversion and distribution] --> FP[Flight and propulsion systems]
-    end
-    PP -- Electrical power --> PC
-    ODI <-- Bidirectional data --> OD
-    LORA -. wireless .-> FV[Forestry vehicles and field devices]
-    G5 -. wireless .-> FV
-```
+![flowchart](../media/flowchart.png)
 
 ## 3 Materials and Methods
 
