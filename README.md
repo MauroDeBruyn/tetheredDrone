@@ -3,14 +3,14 @@
 </h1>
 
 <p align="center">
-  <a href="https://github.com/MauroDeBruyn/">
-    <img alt="MauroDeBruyn - tetheredDroneAsAerialLoRa-5GBaseStation" src="https://img.shields.io/static/v1?label=MauroDeBruyn&message=tetheredDroneAsAerialLoRa-5GBaseStation&color=purple&logo=github"></a>
+  <a href="https://github.com/MauroDeBruyn/tetheredDrone">
+    <img alt="MauroDeBruyn - tetheredDroneAsAerialLoRa-5GBaseStation" src="https://img.shields.io/static/v1?label=MauroDeBruyn&message=tetheredDrone&color=purple&logo=github"></a>
   </a>
 
-  <img alt="Stars" src="https://img.shields.io/github/stars/MauroDeBruyn/tetheredDroneAsAerialLoRa-5GBaseStation?style=social">
+  <img alt="Stars" src="https://img.shields.io/github/stars/MauroDeBruyn/tetheredDrone?style=social">
   
-  <a href="https://github.com/MauroDeBruyn/REPO-NAME">
-    <img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/MauroDeBruyn/tetheredDroneAsAerialLoRa-5GBaseStation">
+  <a href="https://github.com/MauroDeBruyn/tetheredDrone">
+    <img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/MauroDeBruyn/tetheredDrone">
   </a>
 </p>
 
